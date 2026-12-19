@@ -1,4 +1,11 @@
-# Awesome-Mutual-TLS-MTLS-Authentication
+![Awesome Mutual TLS (mTLS) Authentication](assets/banner.svg)
+
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🔐 Awesome-Mutual-TLS-MTLS-Authentication
 
 ## Top Mutual TLS (mTLS) Authentication Ecosystem
 
@@ -28,105 +35,124 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global Public Key Infrastructure (PKI) and machine identity management market—which underpins mTLS authentication—is estimated at **$6B–$8B+** and growing at ~15–20% CAGR, driven by zero-trust adoption, cloud-native workloads, and post-quantum cryptography readiness. The sector is **moderately fragmented**: hyperscalers (AWS) and edge networks (Cloudflare) dominate cloud-native/edge mTLS, while specialized enterprise PKI vendors (DigiCert, Venafi/CyberArk, Keyfactor, Sectigo) and open-source tools (Caddy, Vault, cert-manager, step-ca) compete across multi-cloud and on-premises environments.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
+| Product | Description & Best For | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| ## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Mutual-TLS-MTLS-Authentication&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Mutual-TLS-MTLS-Authentication&type=date&legend=top-left)
 
-## SaaS/Hosted Platforms
+## 💖 Support
 
+Thank you for exploring this curated list! 🙏 If you found it useful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new mTLS tools or updates
+- 📢 **Sharing** it with your security and platform engineering teams
 
+If you'd like to support my work, you can **[☕ Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**.
 
-- **[Cloudflare Client Certificates](https://developers.cloudflare.com/ssl/client-certs/)**  
+--- | ## ⭐ Star History
 
-  **mTLS for any hostname**—validate client certificates against account-level CAs, then enforce with WAF custom rules or API Shield . **Cloudflare-managed CA** is the default; you can also generate your own private key and CSR . **Enforcement**: mTLS is verified in the Cloudflare WAF phase using `cf.tls_*` dynamic fields—create a WAF Custom Rule with action Block to reject requests without valid certificates . **Best for**: Cloudflare customers wanting mTLS at the edge without operating a CA.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Mutual-TLS-MTLS-Authentication&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Mutual-TLS-MTLS-Authentication&type=date&legend=top-left)
 
+## 💖 Support
 
+Thank you for exploring this curated list! 🙏 If you found it useful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new mTLS tools or updates
+- 📢 **Sharing** it with your security and platform engineering teams
 
-- **[DigiCert ONE Client Authentication Certificates](https://docs.digicert.com/)**  
+If you'd like to support my work, you can **[☕ Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**.
 
-  **mTLS for DigiCert ONE APIs**—required for Software Trust Manager signing operations, Device Trust Manager production issuance, and Content Trust Manager document signing . **Request flow**: generate CSR with OpenSSL, POST to `/account/api/v1/client-auth-certificate`, extract `x509_cert`, package as PKCS#12, test with `--cert` flag . **Best for**: organizations already on DigiCert ONE needing mTLS for high-security API operations.
+--- | ## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Mutual-TLS-MTLS-Authentication&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Mutual-TLS-MTLS-Authentication&type=date&legend=top-left)
 
+## 💖 Support
 
-- **[Sectigo Private CA](https://www.sectigo.com/)**  
+Thank you for exploring this curated list! 🙏 If you found it useful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new mTLS tools or updates
+- 📢 **Sharing** it with your security and platform engineering teams
 
-  **Critical industry shift**: Sectigo is **deprecating the Client Authentication EKU from publicly trusted SSL/TLS certificates**—eIDAS QWAC certificates lose it April 7, 2025; default removal October 14, 2025; permanent removal February 10, 2027 . **No exceptions will be granted**. Sectigo recommends migrating mTLS use cases to **Private CA** solutions where you control issuance policies including Client Authentication EKU . **Best for**: organizations needing to migrate mTLS off publicly trusted certificates before the 2027 deadline.
+If you'd like to support my work, you can **[☕ Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**.
 
+--- | ## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Mutual-TLS-MTLS-Authentication&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Mutual-TLS-MTLS-Authentication&type=date&legend=top-left)
 
-- **[AWS Private CA](https://aws.amazon.com/privateca/)**  
+## 💖 Support
 
-  **Issue client certificates with TLS Client Authentication EKU** for CloudFront origin mTLS—use `EndEntityClientAuthCertificate` template, then import into ACM in `us-east-1` . **Critical limitation**: **ACM automatic renewal does not apply to imported certificates**—you are responsible for monitoring expiration and importing renewed certificates before expiry . **Certificate requirements**: PEM format, max chain depth 3, max chain size 64 KB, max private key size 5 KB, RSA 2048 or ECDSA P-256 . **Best for**: AWS-native teams needing private CA-issued client certificates for CloudFront origin mTLS.
+Thank you for exploring this curated list! 🙏 If you found it useful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new mTLS tools or updates
+- 📢 **Sharing** it with your security and platform engineering teams
 
+If you'd like to support my work, you can **[☕ Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**.
 
+--- | ## ⭐ Star History
 
-- **[Venafi/CyberArk Certificate Manager](https://www.venafi.com/)**  
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Mutual-TLS-MTLS-Authentication&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Mutual-TLS-MTLS-Authentication&type=date&legend=top-left)
 
-  **Enterprise machine identity management**—Venafi Trust Protection Platform 25.1 provides discovery, enrollment, provisioning, and lifecycle management for certificates and keys . **Certificate Manager for Kubernetes** (formerly Venafi TLS Protect) monitors cert-manager health, discovers SPIFFE/SVID/mTLS/TLS certificates including those not issued by cert-manager, and enforces standardized policies across multi-cloud clusters . **FIPS 140-2 compliant** signed and scanned builds available . **Best for**: enterprises needing discovery and governance of mTLS certificates across complex Kubernetes and multi-cloud estates.
+## 💖 Support
 
+Thank you for exploring this curated list! 🙏 If you found it useful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new mTLS tools or updates
+- 📢 **Sharing** it with your security and platform engineering teams
 
+If you'd like to support my work, you can **[☕ Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**.
 
-- **[Keyfactor](https://www.keyfactor.com/)**  
+--- |
+| **[AWS Private CA](https://aws.amazon.com/privateca/)** | Issue client certs with `EndEntityClientAuthCertificate` template for CloudFront origin mTLS; import into ACM (`us-east-1`, manual renewal required). **Best for:** AWS-native teams. | **$50/mo** (Short-Lived CA) or **$400/mo** (General-Purpose CA) + $0.75/cert (first 1,000 certs) | **30-day free trial** for the first private CA created per AWS account/Region | **~$128.7B** FY2025 revenue (~$184B annualized run rate Q3 2026) |
+| **[Okta mTLS Client Authentication](https://developer.okta.com/)** | Binds access tokens to client TLS certs via `self_signed_tls_client_auth` (`cnf.x5t#S256` thumbprint). **Best for:** Okta customers preventing token replay. | **$6/user/mo** (Starter, billed annually; $1,500/yr min contract) | **Integrator Free Plan:** 10 active users, 100 auth/min (non-prod); **30-day** Workforce free trial | **$2.9B** FY2026 revenue (~$34B–$37B market cap) |
+| **[Cloudflare Client Certificates](https://developers.cloudflare.com/ssl/client-certs/)** | Zone-level mTLS enforced via WAF custom rules (`cf.tls_*`) or API Shield; Cloudflare-managed or custom CA. **Best for:** Edge mTLS without operating a CA. | **$0/mo** (Free plan, zone-level mTLS); Pro **$20/mo**; Business **$200/mo** | **100 active client certs/zone** forever on Free plan (Access mTLS requires PAYG/Enterprise) | **$2.17B** FY2025 revenue (~$120B–$131B market cap) |
+| **[Venafi/CyberArk Certificate Manager](https://www.venafi.com/)** | Enterprise machine identity management (TPP 25.1 & Kubernetes) with multi-cloud discovery and FIPS 140-2 builds. **Best for:** Complex Kubernetes & multi-cloud estates. | **Enterprise quote** (Starter/Max SaaS tiers capped at 500 certs) | **30-day free trial** for SaaS (TLS Protect Cloud) | **$1.36B** FY2025 revenue (~$20B–$21B market cap; acquired Venafi for $1.54B) |
+| **[DigiCert ONE Client Authentication Certificates](https://docs.digicert.com/)** | mTLS for DigiCert ONE APIs (Software, Device, and Content Trust Manager) via CSR + PKCS#12. **Best for:** Existing DigiCert ONE orgs. | **Enterprise quote** (no public self-serve tier; scales by devices/certs) | **30-day free trial** (via DigiCert Sales) | **~$8B** enterprise valuation (PE-backed; ~$345M–$375M EBITDA) |
+| **[Keyfactor](https://www.keyfactor.com/)** | Post-quantum mTLS (ML-DSA certs & ML-KEM key exchange) via EJBCA 9.3, ACME, CMP, CRL/OCSP. **Best for:** Post-quantum mTLS migration. | **~$1.14/hr** on AWS Marketplace (EJBCA Cloud software fee + AWS infra) | **30-day free trial** on AWS/Azure Marketplace (software fee waived; cloud infra billed) | **>$200M ARR** (Q3 2026; $1.3B+ valuation, $1B+ Series F) |
+| **[Sectigo Private CA](https://www.sectigo.com/)** | Private CA via Sectigo Certificate Manager to replace public certs losing Client Auth EKU by Feb 10, 2027. **Best for:** Migrating mTLS off public CAs. | **Enterprise quote** (SCM Pro/Enterprise per-domain or volume) | **30-day free trial** (no credit card required) | **~$90M–$100M+** est. annual revenue (~$900M GI Partners buyout) |
 
-  **Post-quantum mTLS interoperability**—EJBCA 9.3 with Bouncy Castle 1.80 and OpenSSL 3.5 supports **ML-DSA certificates for mTLS authentication** and **ML-KEM key exchange** . **Tested**: EJBCA-issued ML-DSA certs validated in OpenSSL; mTLS authenticated with PQC certificates between OpenSSL and Bouncy Castle . **Certificate Lifecycle Management**: PQC-enabled CSR generation, issuance, validation, CRL/OCSP revocation, CMP, and ACME . **Best for**: organizations planning crypto-agile migration to post-quantum mTLS.
 
 
+## 🛠️ Open-Source GitHub Projects
 
-- **[Okta mTLS Client Authentication](https://developer.okta.com/)**  
+- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub Repo stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
+  **Automatic HTTPS & native mTLS reverse proxy**—supports client certificate verification (`client_auth`) out of the box with zero external dependencies, automatic certificate management, and internal PKI. **Best for:** teams wanting a modern web server/proxy with built-in mTLS and ACME automation.
 
-  **Self-service Early Access**—binds access tokens to the client TLS certificate via `self_signed_tls_client_auth` . **How it works**: present X.509 certificate during TLS handshake; Okta validates against registered JWKSet; issues token with `cnf.x5t#S256` claim containing certificate thumbprint . **Critical requirement**: resource server must compare thumbprint against token's `cnf.x5t#S256` and reject missing/mismatched certificates—**validating token signature alone is not sufficient** . **Limitations**: cannot use implicit or password grant types; DPoP cannot be enabled . **Best for**: Okta customers wanting certificate-bound access tokens to prevent token replay.
+- **[mkcert](https://github.com/FiloSottile/mkcert)** [![GitHub Repo stars](https://img.shields.io/github/stars/FiloSottile/mkcert?style=social&color=white)](https://github.com/FiloSottile/mkcert/stargazers)  
+  **Zero-config local CA**—creates locally trusted development certificates and client certificates (`-client`) with no configuration. **Best for:** developers testing mTLS locally without fighting browser/OS trust stores.
 
+- **[HashiCorp Vault PKI Secrets Engine](https://github.com/hashicorp/vault)** [![GitHub Repo stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers)  
+  **Generate X.509 certificates from a CA you control**—Vault acts as root and intermediate CA, issuing certificates to services with Vault Agent sidecar renewal and least-privilege role enforcement. **Best for:** teams already on Vault wanting automated certificate lifecycle and least-privilege issuance.
 
+- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub Repo stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+  **Cloud-native L7 proxy & service mesh data plane**—provides high-performance mTLS termination/origination, SDS (Secret Discovery Service) dynamic cert rotation, and SPIFFE validation. **Best for:** microservices and service meshes (Istio, Consul) needing Envoy-based mTLS.
 
-## Open-Source GitHub Projects
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub Repo stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+  **Secretless application access without VPNs**—multiplexes all connections to apps and services on a single public-facing port using mTLS and short-lived certificate auth with session recording. **Best for:** teams replacing VPNs with identity-based mTLS access.
 
+- **[cert-manager](https://github.com/cert-manager/cert-manager)** [![GitHub Repo stars](https://img.shields.io/github/stars/cert-manager/cert-manager?style=social&color=white)](https://github.com/cert-manager/cert-manager/stargazers)  
+  **Kubernetes-native certificate management**—automates issuance and renewal from Vault, ACME, and private CAs for pod-to-pod and ingress mTLS. **Best for:** Kubernetes teams wanting automated mTLS certificate lifecycle without manual CSR handling.
 
+- **[Smallstep step-ca](https://github.com/smallstep/certificates)** [![GitHub Repo stars](https://img.shields.io/github/stars/smallstep/certificates?style=social&color=white)](https://github.com/smallstep/certificates/stargazers)  
+  **Open-source online CA** designed to make internal mTLS as easy as Let's Encrypt, with OAuth/OIDC provisioners for SSO-integrated personal certificates and automatic rotation. **Best for:** teams wanting an open-source internal CA with SSO-integrated personal certs.
 
-- **[Smallstep step-ca](https://github.com/smallstep/certificates)**  
-
-  **Open-source online CA** designed to make internal mTLS as easy as Let's Encrypt . **OAuth/OIDC provisioners**: `step v0.9.0` adds OpenID Connect authentication—developers obtain **personal certificates via existing SSO providers** instead of SSH-and-curl workarounds . **Bootstrap helpers**: `ca.BootstrapClient`, `ca.BootstrapServer`, `ca.BootstrapListener` automatically configure mTLS with certificate rotation after 2/3 of lifetime . **Use case**: every entity in your infrastructure can obtain a valid certificate, enabling mutual authentication for every connection . **Best for**: teams wanting an open-source internal CA with SSO-integrated personal certificates and automatic renewal—no proprietary PKI required.
-
-
-
-- **[HashiCorp Vault PKI Secrets Engine](https://github.com/hashicorp/vault)**  
-
-  **Generate X.509 certificates from a CA you control**—Vault acts as root and intermediate CA, issuing certificates to services . **Vault Agent sidecar**: each service communicates with its own Vault Agent, which authenticates via AppRole, receives a token with capabilities to request/renew TLS certificates, writes secrets to files via templates, and signals services to reload on renewal . **Least privilege**: each service can request certificates only for its own common name—Vault prevents requests for names outside the role configuration . **Security model**: rogue service cannot impersonate another even with spoofed certificate; mTLS encrypts service data in transit . **Best for**: teams already on Vault wanting mTLS with automated certificate lifecycle and least-privilege issuance.
-
-
-
-- **[Teleport](https://github.com/gravitational/teleport)**  
-
-  **Secretless application access without VPNs**—multiplexes all connections to all apps and services on a **single public-facing port** using mTLS and certificate auth . **Zero trust**: access granted based on identity and authorization of the individual, with actions preserved via session recording . **Eliminates static credentials**: users and services authenticate through physical-world attributes—biometrics for humans, secure enclaves for machines . **Per-session MFA** for critical resources . **Best for**: teams wanting to replace VPNs with identity-based mTLS access and session-level audit trails.
-
-
-
-- **[peerlink](https://pkg.go.dev/github.com/nfltr/link/peerlink)**  
-
-  **Go library for mutual TLS with certificate-named peers**—example shows both ends presenting certificates of one CA, listener verifying dialer's certificate, and `link.CertAuth` naming the peer by its certificate CommonName (e.g., "client") . **TLS 1.3 minimum**; uses `tls.RequireAndVerifyClientCert` . **Best for**: Go developers wanting a lightweight mTLS peer authentication library with certificate-based identity naming.
-
-
-
-- **[certs (Go package)](https://pkg.go.dev/)**  
-
-  **Certificate generation and management helpers** for server transports—issues and rotates TLS material for listeners . **mTLS routines**: `MtlsC2ImplantGenerateECCCertificate`, `MtlsC2ServerGenerateECCCertificate`, `OperatorClientGenerateCertificate`, `OperatorClientGetCertificate` . **ACME integration**: `GetACMEManager` for automatic certificate issuance . **Best for**: Go developers wanting reusable certificate generation/rotation helpers for mTLS listeners and clients.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **cert-manager** — Kubernetes-native certificate management with automatic issuance and renewal from various CAs including Vault, ACME, and private CAs. **Best for**: Kubernetes teams wanting automated mTLS certificate lifecycle without manual CSR handling.
-
-- **SPIFFE/SPIRE** — CNCF-graduated identity framework issuing SVIDs (SPIFFE Verifiable Identity Documents) for mTLS between workloads. **Best for**: platform teams wanting cryptographic workload identity across clusters and clouds.
+- **[SPIFFE/SPIRE](https://github.com/spiffe/spire)** [![GitHub Repo stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
+  **CNCF-graduated workload identity framework**—issues short-lived SVIDs (SPIFFE Verifiable Identity Documents) for mTLS between workloads across clusters and clouds. **Best for:** platform teams wanting cryptographic workload identity at scale.
 
 
 
@@ -134,7 +160,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -152,7 +178,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -169,6 +195,19 @@ Star the repo if you find it useful!
 - **Smallstep's OAuth/OIDC provisioners solve the personal certificate problem**: The right way to connect to an mTLS service is with a personal certificate, but obtaining one was historically unreasonable for most developers. `step v0.9.0` makes it easy via existing SSO providers .
 
 
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Mutual-TLS-MTLS-Authentication&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Mutual-TLS-MTLS-Authentication&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list! 🙏 If you found it useful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new mTLS tools or updates
+- 📢 **Sharing** it with your security and platform engineering teams
+
+If you'd like to support my work, you can **[☕ Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**.
 
 ---
 
